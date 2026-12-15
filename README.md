@@ -1,2 +1,1 @@
-# SURPO-Lab-1 
-My first Git laboratory work. 
+Version from feature-2 
