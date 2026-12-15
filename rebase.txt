@@ -1,1 +1,3 @@
-Version from main branch 
+Version from main branch
+Version from rebase branch
+Rebase conflict resolved successfully.
